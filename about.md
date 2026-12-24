@@ -13,11 +13,11 @@ We’re a small lab building AI-native tools in the open. We publish the evidenc
 
 ## How we work
 
-- **Reproducible** benchmarks and tests run from a clean checkout — offline where possible, on small models and CPU where we can manage it.
-- **Honest reporting** claims are separated from evidence. A capability stays marked as pending until it has been demonstrated.
-- **Negative results are contributions** failed hypotheses are written down with the same care as the working ones.
-- **本地优先** memory lives in external, auditable, user-owned stores; experiments do not require a hosted service.
-- **Human in the loop** humans hold the irreversible gates, while machines handle facts and reversible steps.
+- **Reproducible** Benchmarks and tests run from a clean checkout — offline where possible, on small models and CPU where we can manage it.
+- **Honest reporting** Claims are separated from evidence. A capability stays marked as pending until it has been demonstrated.
+- **Negative results are contributions** Failed hypotheses are written down with the same care as the working ones.
+- **Local-first** Memory lives in external, auditable, user-owned stores; experiments do not require a hosted service.
+- **Human in the loop** Humans hold the irreversible gates, while machines handle facts and reversible steps.
 
 ## Current focus
 
