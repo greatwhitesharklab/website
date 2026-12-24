@@ -1,29 +1,31 @@
 :root {
-  --vp-c-bg: #f6f8f4;
-  --vp-c-bg-soft: #e7efec;
-  --vp-c-text-1: #092c39;
-  --vp-c-text-2: #415e65;
-  --vp-c-brand-1: #006b69;
-  --vp-c-brand-2: #007974;
-  --vp-c-divider: #c8d6d3;
+  --vp-c-bg: #f7faff;
+  --vp-c-bg-soft: #e7f1fc;
+  --vp-c-text-1: #0e192b;
+  --vp-c-text-2: #424f60;
+  --vp-c-brand-1: #115bb9;
+  --vp-c-brand-2: #174e98;
+  --vp-c-divider: #c8d8eb;
   --vp-nav-height: 74px;
 }
 .dark {
-  --vp-c-bg: #061a24;
-  --vp-c-bg-soft: #112f39;
-  --vp-c-text-1: #effaf6;
-  --vp-c-text-2: #b3cdd2;
-  --vp-c-brand-1: #80e4d6;
-  --vp-c-brand-2: #5ad3c4;
-  --vp-c-divider: #324951;
+  --vp-c-bg: #0e151f;
+  --vp-c-bg-soft: #14263e;
+  --vp-c-text-1: #f5f9ff;
+  --vp-c-text-2: #b8cbe1;
+  --vp-c-brand-1: #65dafa;
+  --vp-c-brand-2: #9ae7ff;
+  --vp-c-divider: #30445d;
 }
-.VPNavBarTitle .title::before, .label::before {
+.VPNavBarTitle img.logo { height: 34px; border-radius: 50%; }
+.label::before { box-shadow: 0 0 0 4px #ffba2424; }
+.label::before {
   content: '';
   display: inline-block;
   width: 9px;
   height: 9px;
   margin-right: 10px;
-  background: #ff7853;
+  background: #ffb928;
   border-radius: 50%;
 }
 .lab {
@@ -38,7 +40,30 @@
   grid-template-columns: 49% 51%;
   align-items: center;
 }
-.hero img { width: 100%; height: auto; }
+.hero h1 span { color: var(--vp-c-brand-1); }
+.portrait {
+  display: grid;
+  place-items: center;
+  width: min(100%, 470px);
+  aspect-ratio: 1;
+  margin: auto;
+  background: url('/circuit.svg') center / cover;
+}
+.portrait img, .about::before {
+  width: 83%;
+  height: auto;
+  border-radius: 50%;
+  border: 5px solid white;
+  box-shadow: 0 0 0 1px #53759e55, 0 18px 60px #176acc29;
+}
+.about::before {
+  content: '';
+  float: right;
+  width: clamp(110px, 17vw, 210px);
+  aspect-ratio: 1;
+  background: white url('/lab.webp') center / cover;
+  margin: 0 0 24px 32px;
+}
 .label, .about li::before {
   font: 600 13px/1.6 ui-monospace, monospace;
   color: var(--vp-c-brand-1);
@@ -76,7 +101,7 @@
 .hero a:first-child {
   padding: 12px 22px;
   border-radius: 8px;
-  background: var(--vp-c-text-1);
+  background: var(--vp-c-brand-1);
   color: var(--vp-c-bg);
 }
 a:focus-visible, button:focus-visible { outline: 3px solid var(--vp-c-brand-1); outline-offset: 4px; }
@@ -92,13 +117,13 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--vp-c-brand-1); 
 .project::after {
   content: '';
   position: absolute;
-  inset: 0 0 0 58%;
+  inset: 0 0 0 62%;
   z-index: -1;
-  background: repeating-radial-gradient(ellipse at 80% 110%, transparent 0 12px, var(--vp-c-brand-1) 13px 14px);
-  mask-image: linear-gradient(90deg, transparent, black);
-  opacity: .38;
+  background: url('/circuit.svg') center / 110% auto no-repeat;
+  opacity: .78;
 }
-.about h2 { margin-top: 72px; font-size: clamp(30px, 3vw, 42px); }
+.project p { max-width: 60%; }
+.about h2 { clear: both; margin-top: 72px; font-size: clamp(30px, 3vw, 42px); }
 .about ul { counter-reset: item; }
 .about li {
   display: grid;
@@ -123,7 +148,9 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--vp-c-brand-1); 
 }
 @media (max-width: 760px) {
   .hero { grid-template-columns: 1fr; gap: 28px; }
-  .hero img { width: min(100%, 420px); margin: auto; }
+  .portrait { width: min(83%, 320px); }
+  .about::before { float: none; display: block; margin: 0 0 32px; }
+  .project p { max-width: none; }
   .lab { font-size: 16px; }
   .lab h1 { font-size: min(14vw, 74px); }
   .lab a { font-size: 14px; }
@@ -135,5 +162,6 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--vp-c-brand-1); 
 }
 
 @media (max-width: 359px) {
-  .VPNavBarTitle a.title { font-size: 14px; }
+  .VPNavBarTitle a.title { font-size: 13px; }
+  .VPNavBarTitle img.logo { height: 24px; }
 }

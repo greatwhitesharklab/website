@@ -10,14 +10,14 @@ title: Home
 
 <span class="label">AI tools & open research</span>
 
-# Great White<br>Shark Lab
+# Great White<br><span>Shark Lab</span>
 
 We build tools for teams of AI agents and publish research you can reproduce, including what didn’t work.
 
 [Explore LucyOS →](/projects) [About the lab](/about)
 
 </div>
-<img src="/pelagic.svg" width="620" height="490" alt="">
+<div class="portrait"><img src="/lab.webp" width="456" height="456" alt=""></div>
 </section>
 
 <section class="project">

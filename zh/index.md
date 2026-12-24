@@ -10,14 +10,14 @@ title: 首页
 
 <span class="label">AI 工具与开放研究</span>
 
-# Great White<br>Shark Lab
+# Great White<br><span>Shark Lab</span>
 
 我们为 AI 智能体团队开发协作工具，公开可复现的研究，也记录那些没走通的路。
 
 [探索 LucyOS →](/zh/projects) [关于实验室](/zh/about)
 
 </div>
-<img src="/pelagic.svg" width="620" height="490" alt="">
+<div class="portrait"><img src="/lab.webp" width="456" height="456" alt=""></div>
 </section>
 
 <section class="project">
