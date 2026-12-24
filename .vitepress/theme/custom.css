@@ -18,8 +18,8 @@
   --vp-c-divider: #30445d;
 }
 .VPNavBarTitle img.logo { height: 34px; border-radius: 50%; }
-.label::before { box-shadow: 0 0 0 4px #ffba2424; }
-.label::before {
+.lab .label::before { box-shadow: 0 0 0 4px #ffba2424; }
+.lab .label::before {
   content: '';
   display: inline-block;
   width: 9px;
@@ -40,7 +40,8 @@
   grid-template-columns: 49% 51%;
   align-items: center;
 }
-.hero h1 span { color: var(--vp-c-brand-1); }
+.hero h1 { color: var(--vp-c-brand-1); }
+.hero h1::first-line { color: var(--vp-c-text-1); }
 .portrait {
   display: grid;
   place-items: center;
@@ -64,7 +65,7 @@
   background: white url('/lab.webp') center / cover;
   margin: 0 0 24px 32px;
 }
-.label, .about li::before {
+.lab .label, .about li::before {
   font: 600 13px/1.6 ui-monospace, monospace;
   color: var(--vp-c-brand-1);
   letter-spacing: .11em;

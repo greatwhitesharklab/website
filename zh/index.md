@@ -10,7 +10,7 @@ title: 首页
 
 <span class="label">AI 工具与开放研究</span>
 
-# Great White<br><span>Shark Lab</span>
+# Great White Shark Lab
 
 我们为 AI 智能体团队开发协作工具，公开可复现的研究，也记录那些没走通的路。
 

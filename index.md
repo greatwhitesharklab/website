@@ -10,7 +10,7 @@ title: Home
 
 <span class="label">AI tools & open research</span>
 
-# Great White<br><span>Shark Lab</span>
+# Great White Shark Lab
 
 We build tools for teams of AI agents and publish research you can reproduce, including what didn’t work.
 
