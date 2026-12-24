@@ -16,18 +16,7 @@ export default defineConfig({
         nav: [
           { text: 'Home', link: '/' },
           { text: 'About', link: '/about' },
-          { text: 'Projects', link: '/projects' },
-          { text: 'GitHub', link: 'https://github.com/greatwhitesharklab' }
-        ],
-        sidebar: [
-          {
-            text: 'Lab',
-            items: [
-              { text: 'Home', link: '/' },
-              { text: 'About', link: '/about' },
-              { text: 'Projects', link: '/projects' }
-            ]
-          }
+          { text: 'Projects', link: '/projects' }
         ],
         langMenuLabel: 'Change language'
       }
@@ -41,18 +30,7 @@ export default defineConfig({
         nav: [
           { text: '首页', link: '/zh/' },
           { text: '关于', link: '/zh/about' },
-          { text: '项目', link: '/zh/projects' },
-          { text: 'GitHub', link: 'https://github.com/greatwhitesharklab' }
-        ],
-        sidebar: [
-          {
-            text: '实验室',
-            items: [
-              { text: '首页', link: '/zh/' },
-              { text: '关于', link: '/zh/about' },
-              { text: '项目', link: '/zh/projects' }
-            ]
-          }
+          { text: '项目', link: '/zh/projects' }
         ],
         langMenuLabel: '切换语言'
       }

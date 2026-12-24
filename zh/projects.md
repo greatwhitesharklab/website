@@ -1,16 +1,28 @@
 ---
+layout: page
 title: 项目
 ---
 
+<main class="lab projects">
+
+<span class="label">Great White Shark Lab</span>
+
 # 项目
 
-公开项目列表保持简短。今天它是一个项目。
+怎样让多个智能体分工协作，同时让人掌握关键决策？
+
+<section class="project">
+
+<span class="label">开源项目 / DeepSeek Harness</span>
 
 ## LucyOS
 
-AI 原生组织操作系统：把公司作为一个有治理的 agent 组织来运行——账本是唯一真相，流程是数据，完成度的度量是它需要多少人介入。
+为 AI 智能体协作而建的组织操作系统。角色与流程写在配置里，协作记录保存在共享账本中，不可逆的操作由人决定。
 
-- 网站：<https://lucyos.greatwhiteshark.com>
-- 源码：<https://github.com/greatwhitesharklab/dsh-plugin-lucyos>
+[访问 LucyOS ↗](https://lucyos.greatwhiteshark.com) [GitHub 源码 ↗](https://github.com/greatwhitesharklab/dsh-plugin-lucyos)
 
-更多项目正在路上。
+</section>
+
+[我们的工作方式 →](/zh/about)
+
+</main>

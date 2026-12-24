@@ -1,16 +1,28 @@
 ---
+layout: page
 title: Projects
 ---
 
+<main class="lab projects">
+
+<span class="label">Great White Shark Lab</span>
+
 # Projects
 
-We keep the public list short. Today it is one project.
+How can a team of agents work together while people stay in control of the decisions that matter?
+
+<section class="project">
+
+<span class="label">Open source / DeepSeek Harness</span>
 
 ## LucyOS
 
-An AI-native organization OS: run your company as a governed agent organization — the ledger is the only truth, process is data, and the measure of completeness is how few human interventions it needs.
+An organization OS for AI agents. Roles and workflows live in configuration, a shared ledger records what happened, and people decide when a step can’t be undone.
 
-- Website: <https://lucyos.greatwhiteshark.com>
-- Source: <https://github.com/greatwhitesharklab/dsh-plugin-lucyos>
+[Visit LucyOS ↗](https://lucyos.greatwhiteshark.com) [Source on GitHub ↗](https://github.com/greatwhitesharklab/dsh-plugin-lucyos)
 
-More coming.
+</section>
+
+[How we work →](/about)
+
+</main>
