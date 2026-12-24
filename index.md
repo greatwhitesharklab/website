@@ -28,7 +28,7 @@ We build tools for teams of AI agents and publish research you can reproduce, in
 
 An organization OS for AI agents. Roles and workflows live in configuration, a shared ledger records what happened, and people decide when a step can’t be undone.
 
-[Visit LucyOS ↗](https://lucyos.greatwhiteshark.com) [Source on GitHub ↗](https://github.com/greatwhitesharklab/dsh-plugin-lucyos)
+[Visit LucyOS ↗](https://lucyos.greatwhitesharklab.com) [Source on GitHub ↗](https://github.com/greatwhitesharklab/dsh-plugin-lucyos)
 
 </section>
 
