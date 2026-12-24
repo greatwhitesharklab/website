@@ -17,7 +17,7 @@ title: 首页
 [探索 LucyOS →](/zh/projects) [关于实验室](/zh/about)
 
 </div>
-<div class="portrait"><img src="/lab.webp" width="456" height="456" alt=""></div>
+<img src="/hero.webp" width="1888" height="833" fetchpriority="high" alt="">
 </section>
 
 <section class="project">

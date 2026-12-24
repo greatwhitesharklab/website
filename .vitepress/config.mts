@@ -3,7 +3,11 @@ import { defineConfig } from 'vitepress'
 export default defineConfig({
   title: 'Great White Shark Lab',
   description: 'AI-native tools and honest research.',
-  head: [['link', { rel: 'icon', type: 'image/png', href: '/mark.png' }]],
+  head: [
+    ['link', { rel: 'icon', type: 'image/png', href: '/mark.png' }],
+    ['meta', { property: 'og:image', content: 'https://greatwhiteshark.com/og.jpg' }],
+    ['meta', { name: 'twitter:card', content: 'summary_large_image' }]
+  ],
   base: '/',
   cleanUrls: false,
   srcExclude: ['README.md'],

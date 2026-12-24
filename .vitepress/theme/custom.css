@@ -35,29 +35,37 @@
   font-size: 18px;
   line-height: 1.65;
 }
+.index { padding-top: clamp(20px, 3vw, 44px); }
 .hero {
-  display: grid;
-  grid-template-columns: 49% 51%;
-  align-items: center;
+  --vp-c-bg: #03192e;
+  --vp-c-text-1: #f5f9ff;
+  --vp-c-text-2: #d3e5f5;
+  --vp-c-brand-1: #76e4ff;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border-radius: 20px;
+  background: var(--vp-c-bg);
 }
+.hero > div { width: 48%; padding: 5% 0 5% 5%; }
 .hero h1 { color: var(--vp-c-brand-1); }
 .hero h1::first-line { color: var(--vp-c-text-1); }
-.portrait {
-  display: grid;
-  place-items: center;
-  width: min(100%, 470px);
-  aspect-ratio: 1;
-  margin: auto;
-  background: url('/circuit.svg') center / cover;
+.index .hero h1 { font-size: min(5.9vw, 76px); }
+.hero img {
+  position: absolute;
+  z-index: -1;
+  right: 0;
+  top: 0;
+  width: 78%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 36% center;
+  mask-image: linear-gradient(to right, transparent 5%, #0002 29%, black 40%);
 }
-.portrait img, .about::before {
-  width: 83%;
-  height: auto;
+.about::before {
   border-radius: 50%;
   border: 5px solid white;
   box-shadow: 0 0 0 1px #53759e55, 0 18px 60px #176acc29;
-}
-.about::before {
   content: '';
   float: right;
   width: clamp(110px, 17vw, 210px);
@@ -143,13 +151,18 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--vp-c-brand-1); 
   color: var(--vp-c-text-2);
 }
 .gwsl-footer a { text-decoration: underline; text-underline-offset: 3px; }
-@media (prefers-reduced-motion: no-preference) {
-  .hero img { transition: transform .65s ease; }
-  .hero img:hover { transform: translateY(-6px); }
+@media (max-width: 900px) {
+  .hero > div { width: auto; padding: 8% 7% 0; }
+  .index .hero h1 { font-size: min(11vw, 68px); }
+  .hero img {
+    position: static;
+    display: block;
+    width: 100%;
+    height: auto;
+    mask-image: linear-gradient(transparent, black 22%);
+  }
 }
 @media (max-width: 760px) {
-  .hero { grid-template-columns: 1fr; gap: 28px; }
-  .portrait { width: min(83%, 320px); }
   .about::before { float: none; display: block; margin: 0 0 32px; }
   .project p { max-width: none; }
   .lab { font-size: 16px; }

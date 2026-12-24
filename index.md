@@ -17,7 +17,7 @@ We build tools for teams of AI agents and publish research you can reproduce, in
 [Explore LucyOS →](/projects) [About the lab](/about)
 
 </div>
-<div class="portrait"><img src="/lab.webp" width="456" height="456" alt=""></div>
+<img src="/hero.webp" width="1888" height="833" fetchpriority="high" alt="">
 </section>
 
 <section class="project">
