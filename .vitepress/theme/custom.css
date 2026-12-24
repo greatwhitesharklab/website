@@ -115,23 +115,11 @@
 }
 a:focus-visible, button:focus-visible { outline: 3px solid var(--vp-c-brand-1); outline-offset: 4px; }
 .project {
-  position: relative;
-  isolation: isolate;
-  overflow: hidden;
   margin-top: clamp(36px, 6vw, 80px);
   background: var(--vp-c-bg-soft);
   padding: clamp(24px, 5vw, 64px);
   border-radius: 20px;
 }
-.project::after {
-  content: '';
-  position: absolute;
-  inset: 0 0 0 62%;
-  z-index: -1;
-  background: url('/circuit.svg') center / 110% auto no-repeat;
-  opacity: .78;
-}
-.project p { max-width: 60%; }
 .about h2 { clear: both; margin-top: 72px; font-size: clamp(30px, 3vw, 42px); }
 .about ul { counter-reset: item; }
 .about li {
@@ -164,7 +152,6 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--vp-c-brand-1); 
 }
 @media (max-width: 760px) {
   .about::before { float: none; display: block; margin: 0 0 32px; }
-  .project p { max-width: none; }
   .lab { font-size: 16px; }
   .lab h1 { font-size: min(14vw, 74px); }
   .lab a { font-size: 14px; }
@@ -172,7 +159,6 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--vp-c-brand-1); 
   .hero a:first-child { padding: 10px 14px; }
   .about li, .about ul:last-of-type li { grid-template-columns: 36px 1fr; row-gap: 6px; }
   .about li::before { grid-row: 1 / 3; }
-  .project::after { inset: 70% 0 0 60%; opacity: .18; }
 }
 
 @media (max-width: 359px) {
