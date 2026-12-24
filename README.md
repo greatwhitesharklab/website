@@ -1,6 +1,6 @@
 # greatwhitesharklab/website
 
-Source for [greatwhiteshark.com](https://greatwhiteshark.com) — the Great White Shark Lab site: AI-native tools and honest research. Built with [VitePress](https://vitepress.dev), bilingual: English at `/`, 简体中文 at `/zh/`.
+Source for [greatwhitesharklab.com](https://greatwhitesharklab.com) — the Great White Shark Lab site: AI-native tools and honest research. Built with [VitePress](https://vitepress.dev), bilingual: English at `/`, 简体中文 at `/zh/`.
 
 ## Develop
 
@@ -37,7 +37,7 @@ Connect this repository in Cloudflare Pages with:
 | Build output directory | `.vitepress/dist` |
 | Environment variable | `NODE_VERSION=20` |
 
-- **Custom domains**: add `greatwhiteshark.com` to the Pages project. Cloudflare DNS handles the apex with automatic CNAME flattening + TLS. Add `www.greatwhiteshark.com` as a second custom domain.
-- **www → apex**: Cloudflare Pages does not redirect `www` to the apex automatically. Add a Cloudflare Redirect Rule: `www.greatwhiteshark.com/*` → `https://greatwhiteshark.com/$1` (301).
+- **Custom domains**: add `greatwhitesharklab.com` to the Pages project. Cloudflare DNS handles the apex with automatic CNAME flattening + TLS. Add `www.greatwhitesharklab.com` as a second custom domain.
+- **www → apex**: Cloudflare Pages does not redirect `www` to the apex automatically. Add a Cloudflare Redirect Rule: `www.greatwhitesharklab.com/*` → `https://greatwhitesharklab.com/$1` (301).
 - **No `CNAME` file**: Cloudflare manages custom-domain DNS/TLS; do not add one to the repo.
 - **PR previews**: enable preview deployments on the Pages project; non-production branches get preview URLs, production is `main` only.
