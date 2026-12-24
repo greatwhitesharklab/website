@@ -1,0 +1,14 @@
+{
+  "name": "greatwhitesharklab-website",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Great White Shark Lab — AI-native tools and honest research",
+  "scripts": {
+    "docs:dev": "vitepress dev",
+    "docs:build": "vitepress build",
+    "docs:preview": "vitepress preview"
+  },
+  "devDependencies": {
+    "vitepress": "1.6.4"
+  }
+}

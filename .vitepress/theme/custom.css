@@ -1,0 +1,44 @@
+.gwsl-footer {
+  border-top: 1px solid var(--vp-c-gutter);
+  padding: 32px 24px;
+  background-color: var(--vp-c-bg);
+  text-align: center;
+}
+
+.gwsl-footer-inner {
+  max-width: var(--vp-layout-max-width);
+  margin: 0 auto;
+}
+
+.gwsl-footer p {
+  line-height: 24px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--vp-c-text-2);
+}
+
+.gwsl-footer a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.gwsl-footer a:hover {
+  color: var(--vp-c-text-1);
+}
+
+.gwsl-project-card {
+  margin: 16px 0;
+  padding: 24px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 12px;
+  background-color: var(--vp-c-bg-soft);
+}
+
+.gwsl-project-card h3 {
+  margin-top: 0;
+}
+
+.gwsl-project-links a {
+  font-weight: 500;
+}
