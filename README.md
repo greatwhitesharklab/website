@@ -19,7 +19,7 @@ npm run docs:preview  # preview the production build
 | --- | --- |
 | `index.md`, `about.md`, `projects.md` | English pages |
 | `zh/` | Simplified Chinese pages (`/zh/`) |
-| `.vitepress/config.mts` | Site, locales, nav, sidebar, local search |
+| `.vitepress/config.mts` | Site, locales, nav, local search |
 | `.vitepress/theme/` | Site footer, browser-language redirect |
 | `public/` | Static assets served at `/` |
 

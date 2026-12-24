@@ -1,42 +1,35 @@
 ---
-layout: home
-
-hero:
-  name: Great White Shark Lab
-  text: AI-native tools and honest research — reproducible results, negative findings included.
-  actions:
-    - theme: brand
-      text: Explore LucyOS
-      link: /projects
-    - theme: alt
-      text: GitHub
-      link: https://github.com/greatwhitesharklab
-
-features:
-  - title: AI-native organization tools
-    details: Software for running an agent organization — roles declared as data, state as the single source of truth, and people holding the irreversible gates.
-  - title: Honest, reproducible research
-    details: Claims separated from evidence, benchmarks that run from a clean checkout, and negative results kept in the record as contributions.
-  - title: Open source in the DSH ecosystem
-    details: LucyOS and companion plugins built on DeepSeek Harness, developed and shared in the open on GitHub.
+layout: page
+title: Home
 ---
 
-## Projects
+<main class="lab index">
 
-<div class="gwsl-project-card">
-  <h3>LucyOS</h3>
-  <p>An AI-native organization OS: run your company as a governed agent organization — the ledger is the only truth, process is data, and the measure of completeness is how few human interventions it needs.</p>
-  <p class="gwsl-project-links">
-    <a href="https://lucyos.greatwhiteshark.com" target="_blank" rel="noreferrer">lucyos.greatwhiteshark.com</a>
-    <span> · </span>
-    <a href="https://github.com/greatwhitesharklab/dsh-plugin-lucyos" target="_blank" rel="noreferrer">GitHub repository</a>
-  </p>
+<section class="hero">
+<div>
+
+<span class="label">AI tools & open research</span>
+
+# Great White Shark Lab
+
+We build tools for teams of AI agents and publish research you can reproduce, including what didn’t work.
+
+[Explore LucyOS →](/projects) [About the lab](/about)
+
 </div>
+<img src="/hero.webp" width="1888" height="833" fetchpriority="high" alt="">
+</section>
 
-More coming.
+<section class="project">
 
-## Follow the lab
+<span class="label">Open source / DeepSeek Harness</span>
 
-We publish code and research notes in the open.
+## LucyOS
 
-[GitHub → greatwhitesharklab](https://github.com/greatwhitesharklab)
+An organization OS for AI agents. Roles and workflows live in configuration, a shared ledger records what happened, and people decide when a step can’t be undone.
+
+[Visit LucyOS ↗](https://lucyos.greatwhiteshark.com) [Source on GitHub ↗](https://github.com/greatwhitesharklab/dsh-plugin-lucyos)
+
+</section>
+
+</main>
